@@ -1,0 +1,20 @@
+{
+  "name": "asciitree",
+  "package": "asciitree",
+  "version": "1.0.0",
+  "title": "مكتبة asciitree — مكتبة asciitree للغة APL للغة APL",
+  "description": "مكتبة asciitree للغة APL. كلمات عربية للغة APL تلف حزمة asciitree.",
+  "entry": "asciitree_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "asciitree"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "asciitree"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-asciitree"
+}
