@@ -3,7 +3,7 @@
  "package": "asciitree",
  "version": "1.0.0",
  "title": "مكتبة asciitree للغة APL",
- "description": "مكتبة asciitree للغة APL. كلمات عربية للغة APL تلف حزمة asciitree.",
+ "description": "رسم الأشجار بالحروف في الطرفية بأسماء عربية: المرور على العقد وجلب الأبناء.",
  "entry": "asciitree_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
